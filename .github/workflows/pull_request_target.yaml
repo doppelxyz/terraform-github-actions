@@ -27,6 +27,10 @@ jobs:
             value = "the_string"
           }
           EOF
+          
+      - name: Hello
+        run: |
+          echo "Hello"
 
       - name: Plan
         uses: dflook/terraform-plan@7878bff63e2099cdc9be9a6f33cbbbf687f8f0fe # v2.2.3
